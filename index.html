@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suvronil Chatterjee, data and machine learning</title>
+<meta name="description" content="Projects, skills and education of Suvronil Chatterjee, a B.Tech AI and ML student looking for a data analyst or ML internship in Kolkata.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FFD60A'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='900' font-size='20' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <h1 data-hero="0.42"><span class="float-in">Suvronil Chatterjee</span></h1>
+  <div class="hero-row">
+    <div data-hero="0.2">
+      <p class="lead">I study AI and machine learning in Bhubaneswar, and I learn fastest by building at hackathons. I clean messy data, train models, and build multi-agent systems that show their evidence.</p>
+      <p class="lead">I’m looking for a data analyst or ML internship in Kolkata, on-site or hybrid.</p>
+      <p class="links"><a href="mailto:suvronil.chatterjee7@gmail.com">suvronil.chatterjee7@gmail.com</a><a href="https://www.linkedin.com/in/suvronil-chatterjee-61652830a">LinkedIn</a><a href="https://github.com/suvronilchatterjee7-create">GitHub</a></p>
+    </div>
+    <ul class="placings" data-hero="0.06">
+      <li><b>2nd</b><div><strong>Tech Zephyr 4.0</strong><span>Machine learning hackathon, IIT Bhubaneswar, November 2026</span></div></li>
+      <li><b>2nd</b><div><strong>VentureX 2026</strong><span>E-Summit, IIT (ISM) Dhanbad. Team Havoc built Rudhira, a blood and plasma supply-chain venture, in 18 hours.</span></div></li>
+      <li><b>3rd</b><div><strong>Data Drift, Srijan ’26</strong><span>Data analytics hackathon, April 2026, with Team Havoc</span></div></li>
+    </ul>
+  </div>
+</div></header>
+
+<div class="rest">
+<main>
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="project" id="netcoop">
+    <button class="shot wide" type="button"><img src="assets/netcoop.jpg" width="1600" height="900" alt="NetCoop AI dashboard showing a link congestion diagnosis with cited evidence"></button>
+    <div class="cols">
+      <div><h3>NetCoop AI finds out why a network failed</h3>
+        <p class="meta">IIT Bhubaneswar Agentic AI Hackathon, October to November 2026</p>
+        <p class="meta">Python, pandas, NumPy, NetworkX, pydantic, pytest, MCP</p></div>
+      <div><p>Specialist agents read the telemetry, debate competing explanations and return one report with a root cause, a confidence score and evidence traced to the raw data. When the data can’t support a claim, the report says so.</p>
+        <p>It reached 98.6% precision across 1,080 held-out synthetic runs and made no wrong claims on fault types it had never seen. A courtroom-style tie-break cut wrong claims on ambiguous cases from 32 to 0. The code has 246 automated tests.</p>
+        <p class="links"><a href="https://github.com/suvronilchatterjee7-create/netcoop-ai">NetCoop code on GitHub</a></p></div>
+    </div>
+  </article>
+
+  <article class="project" id="ledger">
+    <div class="cols mid">
+      <button class="shot" type="button"><img src="assets/ledger-lens.jpg" width="1100" height="688" loading="lazy" alt="Ledger Lens dashboard with budget, spending and flagged records"></button>
+      <div data-drift="28"><h3>Ledger Lens flags public spending that needs a second look</h3>
+        <p class="meta">Techkathon 2026, December 2026</p>
+        <p class="meta">Python, scikit-learn, pandas, FastAPI, SQLite, Framer</p>
+        <p>It screens budgets, tenders, invoices and payments for duplicates, rule breaches and unusual spending, then explains every flag in plain English for an official to review.</p>
+        <p class="links"><a href="https://tame-diversity-123377.framer.app">Ledger Lens live site</a><a href="https://github.com/suvronilchatterjee7-create/ledger-lens">Ledger Lens code</a></p></div>
+    </div>
+    <div class="widget" id="ledger-widget">
+      <div class="seg" role="group" aria-label="Detection results">
+        <button type="button" data-view="found" aria-pressed="true">Found</button><button type="button" data-view="missed" aria-pressed="false">Missed</button><button type="button" data-view="alike" aria-pressed="false">Look-alikes</button>
+      </div>
+      <div class="dots" aria-hidden="true"></div>
+      <p class="cap" aria-live="polite"></p>
+    </div>
+  </article>
+
+  <article class="project" id="intent">
+    <div class="cols mid flip">
+      <div data-drift="28"><h3>Intent turns a rough request into a safe, well-written prompt</h3>
+        <p class="meta">Team Havoc, November to December 2026</p>
+        <p class="meta">Framer, React, Python, Whisper, Ollama</p>
+        <p>Type or speak an idea in English or Hinglish. Intent asks for what’s missing, masks personal data and blocks prompt-injection attacks before anything reaches an AI tool.</p>
+        <p>I built the website and connected its Studio section to Team Havoc’s engine, which runs on a local machine.</p>
+        <p class="links"><a href="https://intent-amber-eight.vercel.app">Intent live site</a><a href="https://github.com/suvronilchatterjee7-create/intent">Intent code</a></p></div>
+      <button class="shot" type="button"><img src="assets/intent.jpg" width="1344" height="840" loading="lazy" alt="Intent website with a box for typing a rough request"></button>
+    </div>
+    <div class="widget cols" id="mask-widget">
+      <div><label for="mask-in">Type a request with a made-up ID in it</label>
+        <textarea id="mask-in" rows="3" spellcheck="false">Refund 4,000 to ABCDE1234F and confirm with sample@okbank</textarea></div>
+      <div><p class="label" id="mask-label">What an AI tool would see</p>
+        <p class="out" id="mask-out" aria-labelledby="mask-label" aria-live="polite"></p>
+        <p class="cap">This is a small pattern check for PAN, Aadhaar, card, UPI and email. It runs in your browser and sends nothing.</p></div>
+    </div>
+  </article>
+
+  <article class="project" id="rescueswarm">
+    <div class="cols">
+      <div id="pose-widget">
+        <svg class="pose" viewBox="0 0 800 600" role="group" aria-label="Aerial frame with two annotated people"><image href="assets/pose-frame.jpg" width="800" height="600"/></svg>
+        <div class="seg" role="group" aria-label="Annotation layers">
+          <button type="button" data-layer="skeleton" aria-pressed="true">Keypoints</button><button type="button" data-layer="outline" aria-pressed="true">Outline</button><button type="button" data-layer="posture" aria-pressed="false">Posture</button>
+        </div>
+        <p class="cap" aria-live="polite">Pick a person in the frame to see their label.</p>
+      </div>
+      <div>
+        <h3>RescueSwarm helps drones find flood survivors</h3>
+        <p class="meta">Two parts I worked on for NIDAR 2.0, Track 1 (Drone Innovation), October to November 2026</p>
+        <h4 id="pose">Pose dataset</h4>
+        <p>300 aerial images with 519 annotated people in COCO and MPII formats. Each person’s posture is labelled, so someone lying down can be reached first. The frame shown is one of the synthetic ones, with its own annotations.</p>
+        <p class="meta">Python, pycocotools, OpenCV, Shapely</p>
+        <p class="links"><a href="https://nidar-iota.vercel.app">Dataset live site</a><a href="https://github.com/suvronilchatterjee7-create/NIDAR">Dataset code</a></p>
+        <h4 id="simulator">Video link and mission simulator</h4>
+        <p>A simulated video link that predicts measured quality to within 0.6 dB, plus a multi-drone simulator with 10 scenarios. It showed that kit count, not search speed, limits how many survivors get help.</p>
+        <p class="meta">Python, NumPy, pytest with 530+ tests</p>
+        <p class="links"><a href="https://github.com/suvronilchatterjee7-create/Nidar-video-transmission">Simulator code</a></p>
+      </div>
+    </div>
+  </article>
+
+  <article class="project ruled cols" id="highway">
+    <div><h3>Highway traffic and emissions</h3>
+      <p class="meta">3rd place at Data Drift, Srijan ’26, April 2026</p>
+      <p class="meta">Python, pandas, NumPy, Matplotlib, Seaborn, Excel</p>
+      <p>I cleaned about 4,120 hourly records from 8 road segments, then found the peak hours, slowest segments and top emission hotspots. The results went into a 5-KPI Excel dashboard, with a simulation of how EV adoption changes CO2.</p>
+      <p class="links"><a href="https://github.com/suvronilchatterjee7-create/Higway-Emission_DataDrift_JU">Highway analysis code</a></p></div>
+    <div id="highway-widget">
+      <div class="seg" role="group" aria-label="Congestion level"><button type="button" data-level="0" aria-pressed="true">Low congestion</button><button type="button" data-level="1" aria-pressed="false">Medium</button><button type="button" data-level="2" aria-pressed="false">High</button></div>
+      <div class="bars" aria-live="polite"></div>
+      <p class="cap">Hourly averages from the project’s data file, after removing the 108 duplicate rows.</p>
+    </div>
+  </article>
+
+  <article class="project ruled cols" id="f1">
+    <div><h3>F1 finishing positions</h3>
+      <p class="meta">Kaggle competition, September 2026</p>
+      <p class="meta">Python, pandas, scikit-learn, Matplotlib, Seaborn</p>
+      <p>A model trained on races from 1950 to 2022 predicts a driver’s finishing position to within 4.72 places on average. A second model sorts finishes into 5 classes with 43.2% accuracy, against about 20% by chance.</p>
+      <p class="links"><a href="https://github.com/suvronilchatterjee7-create/f1-race-prediction-">F1 prediction code</a></p></div>
+    <div id="f1-widget">
+      <div class="seg" role="group" aria-label="Feature group"><button type="button" data-group="all" aria-pressed="true">All features</button><button type="button" data-group="grid" aria-pressed="false">Grid</button><button type="button" data-group="form" aria-pressed="false">Form</button></div>
+      <div class="bars thin"></div>
+      <p class="cap" aria-live="polite"></p>
+    </div>
+  </article>
+
+  <article class="project ruled cols" id="shortener">
+    <div><h3>URL shortener</h3>
+      <p class="meta">Personal project, August 2026</p>
+      <p class="meta">Python, FastAPI, SQLite</p>
+      <p>A versioned REST API with collision-free short codes, custom codes, de-duplication and click tracking. The write-up covers its limits and how it would scale.</p>
+      <p class="links"><a href="https://github.com/suvronilchatterjee7-create/System-Design">URL shortener code</a></p></div>
+    <div id="url-widget">
+      <label for="url-id">Database ID of a saved link</label>
+      <div class="encode"><input id="url-id" type="text" inputmode="numeric" value="1000000000" maxlength="15" autocomplete="off"><output for="url-id" id="url-out"></output></div>
+      <p class="cap">The code is the ID written in base 62, so two links can never share one.</p>
+    </div>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="used" aria-live="polite">Pick an underlined skill to see the projects that use it.</p>
+  <dl class="skills">
+    <div><dt>Data</dt><dd>Python, pandas, NumPy, SQLite, Jupyter, Excel dashboards, KPIs</dd></div>
+    <div><dt>Machine learning and AI</dt><dd>scikit-learn, feature engineering, cross-validation, ensemble models, multi-agent systems, Model Context Protocol, computer vision datasets, prompt engineering</dd></div>
+    <div><dt>Visualisation</dt><dd>Matplotlib, Seaborn, Excel charts</dd></div>
+    <div><dt>Design</dt><dd>UI/UX design, wireframing, prototyping, dashboards, data storytelling, responsive HTML, CSS, JavaScript</dd></div>
+    <div><dt>Engineering</dt><dd>Git, GitHub Actions, pytest, FastAPI, REST APIs, simulation, system design</dd></div>
+  </dl>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="cols">
+    <div><h3>C. V. Raman Global University, Bhubaneswar</h3><p>B.Tech in Computer Science and Engineering (AI and ML)</p><p class="meta">2025 to 2029</p></div>
+    <div><h3>Indian Institute of Technology Guwahati</h3><p>BS in Data Science, an online programme I study alongside my B.Tech</p><p class="meta">September 2025 to June 2029</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Hiring an intern? Write to me.</h2>
+  <p class="lead">I’m also into AI governance, deep learning and blockchain, and I perform music on stage.</p>
+  <p class="links lead"><a href="mailto:suvronil.chatterjee7@gmail.com">suvronil.chatterjee7@gmail.com</a><button type="button" id="copy">Copy email address</button><a href="https://www.linkedin.com/in/suvronil-chatterjee-61652830a">LinkedIn</a><a href="https://github.com/suvronilchatterjee7-create">GitHub</a></p>
+</div></footer>
+</div>
+
+<dialog id="viewer" aria-label="Screenshot"><button type="button">Close screenshot</button><img alt=""></dialog>
+<script src="script.js"></script>
+</body>
+</html>
